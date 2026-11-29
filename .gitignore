@@ -1,0 +1,4 @@
+__pycache__/
+*.tmp
+site/
+darshan_report.html
